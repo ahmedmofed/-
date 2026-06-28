@@ -1,0 +1,6 @@
+{
+  "name": "نورٌ باقٍ",
+  "description": "موقع صدقة جارية على روح الفقيد، يضم المصحف الشريف كاملاً مع التلاوة، أدعية، أذكار، سبحة إلكترونية، نظام ختمة الجمعة التشاركي، والذكريات الطيبة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

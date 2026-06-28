@@ -1,0 +1,276 @@
+{
+  "profile": {
+    "name": "فقيد الشباب جمال أسامة الطراوي",
+    "birthDate": "2001-11-01",
+    "deathDate": "2026-06-20",
+    "bio": "فقيد الشباب الغالي جمال أسامة الطراوي، زهرة ريعان الشباب الذي رحل عن دنيانا تاركاً أثراً طيباً وذكرى عطرة في قلوب كل من عرفه. نسأل الله العلي القدير أن يتغمده بواسع رحمته ويسكنه فسيح جناته، وأن يجعل شبابه في الجنة، ويجعله شفيعاً لوالديه، ويربط على قلوب عائلته ومحبيه بالصبر والسلوان. إنا لله وإنا إليه راجعون.",
+    "imageUrl": "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&q=80&w=300&h=300"
+  },
+  "duas": [
+    {
+      "id": "1",
+      "name": "أحمد الطراوي (شقيق الفقيد)",
+      "text": "اللهم اغفر له وارحمه وعافه واعف عنه وأكرم نزله ووسع مدخله واجعل قبره روضة من رياض الجنة.",
+      "createdAt": "2026-06-25T14:30:00Z"
+    },
+    {
+      "id": "2",
+      "name": "محمد العلي",
+      "text": "اللهم ثبته عند السؤال، ونور له في قبره، واجمعه مع النبيين والصديقين والشهداء والصالحين وحسن أولئك رفيقاً.",
+      "createdAt": "2026-06-26T09:15:00Z"
+    }
+  ],
+  "memories": [
+    {
+      "id": "1",
+      "name": "صالح جابر (جار الفقيد)",
+      "text": "كان رحمه الله خلوقاً مهذباً ومحباً للجميع، يبتسم في وجوهنا دائماً ويسأل عن أحوالنا ويسعى في الخير بقلب نقي طاهر.",
+      "createdAt": "2026-06-25T16:00:00Z"
+    },
+    {
+      "id": "2",
+      "name": "أسامة الطراوي (والد الفقيد)",
+      "text": "كان ابني وقرة عيني جمال باراً بنا، دائم الابتسامة وطيب النفس ومحبوباً من الجميع. أسأل الله العظيم أن يجعله في الفردوس الأعلى ويصبر قلوبنا على فراقه.",
+      "createdAt": "2026-06-26T11:20:00Z"
+    }
+  ],
+  "activeKhatma": {
+    "id": 121,
+    "parts": [
+      {
+        "partNumber": 1,
+        "status": "booked",
+        "readerName": "أحمد"
+      },
+      {
+        "partNumber": 2,
+        "status": "booked",
+        "readerName": "عبد الله"
+      },
+      {
+        "partNumber": 3,
+        "status": "booked",
+        "readerName": "يوسف"
+      },
+      {
+        "partNumber": 4,
+        "status": "booked",
+        "readerName": "سليمان"
+      },
+      {
+        "partNumber": 5,
+        "status": "booked",
+        "readerName": "فهد"
+      },
+      {
+        "partNumber": 6,
+        "status": "read",
+        "readerName": "محمد",
+        "completedAt": "2026-06-26T20:55:00.509Z"
+      },
+      {
+        "partNumber": 7,
+        "status": "read",
+        "readerName": "عمر",
+        "completedAt": "2026-06-26T21:55:00.509Z"
+      },
+      {
+        "partNumber": 8,
+        "status": "read",
+        "readerName": "علي",
+        "completedAt": "2026-06-26T22:55:00.509Z"
+      },
+      {
+        "partNumber": 9,
+        "status": "read",
+        "readerName": "عثمان",
+        "completedAt": "2026-06-26T23:55:00.509Z"
+      },
+      {
+        "partNumber": 10,
+        "status": "read",
+        "readerName": "إبراهيم",
+        "completedAt": "2026-06-27T00:55:00.509Z"
+      },
+      {
+        "partNumber": 11,
+        "status": "available",
+        "readerName": ""
+      },
+      {
+        "partNumber": 12,
+        "status": "available",
+        "readerName": ""
+      },
+      {
+        "partNumber": 13,
+        "status": "available",
+        "readerName": ""
+      },
+      {
+        "partNumber": 14,
+        "status": "available",
+        "readerName": ""
+      },
+      {
+        "partNumber": 15,
+        "status": "available",
+        "readerName": ""
+      },
+      {
+        "partNumber": 16,
+        "status": "available",
+        "readerName": ""
+      },
+      {
+        "partNumber": 17,
+        "status": "available",
+        "readerName": ""
+      },
+      {
+        "partNumber": 18,
+        "status": "available",
+        "readerName": ""
+      },
+      {
+        "partNumber": 19,
+        "status": "available",
+        "readerName": ""
+      },
+      {
+        "partNumber": 20,
+        "status": "available",
+        "readerName": ""
+      },
+      {
+        "partNumber": 21,
+        "status": "available",
+        "readerName": ""
+      },
+      {
+        "partNumber": 22,
+        "status": "available",
+        "readerName": ""
+      },
+      {
+        "partNumber": 23,
+        "status": "available",
+        "readerName": ""
+      },
+      {
+        "partNumber": 24,
+        "status": "available",
+        "readerName": ""
+      },
+      {
+        "partNumber": 25,
+        "status": "available",
+        "readerName": ""
+      },
+      {
+        "partNumber": 26,
+        "status": "available",
+        "readerName": ""
+      },
+      {
+        "partNumber": 27,
+        "status": "available",
+        "readerName": ""
+      },
+      {
+        "partNumber": 28,
+        "status": "available",
+        "readerName": ""
+      },
+      {
+        "partNumber": 29,
+        "status": "available",
+        "readerName": ""
+      },
+      {
+        "partNumber": 30,
+        "status": "available",
+        "readerName": ""
+      }
+    ]
+  },
+  "khatmaArchive": [
+    {
+      "id": 120,
+      "date": "2026-06-19",
+      "participantsCount": 15
+    },
+    {
+      "id": 119,
+      "date": "2026-06-12",
+      "participantsCount": 18
+    },
+    {
+      "id": 118,
+      "date": "2026-06-05",
+      "participantsCount": 12
+    }
+  ],
+  "leaderboard": [
+    {
+      "name": "أحمد الطراوي",
+      "partsRead": 40
+    },
+    {
+      "name": "محمد العلي",
+      "partsRead": 25
+    },
+    {
+      "name": "محمود الصالح",
+      "partsRead": 18
+    },
+    {
+      "name": "يوسف سليمان",
+      "partsRead": 12
+    },
+    {
+      "name": "سعيد الحربي",
+      "partsRead": 8
+    }
+  ],
+  "stats": {
+    "visitorsCount": 1544,
+    "duasCount": 385,
+    "khatmasCount": 120,
+    "quranReadingsCount": 1240
+  },
+  "charityProjects": [
+    {
+      "id": "mosque",
+      "title": "بناء مسجد باسم الفقيد",
+      "description": "مشروع المساهمة في بناء مسجد جامع يتسع لـ 500 مصلٍ، يشمل مصلى للنساء ومدرسة لتعليم القرآن الكريم وبئر ماء.",
+      "imageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=400&h=300",
+      "progress": 75,
+      "status": "ongoing"
+    },
+    {
+      "id": "well",
+      "title": "حفر بئر ارتوازية",
+      "description": "حفر بئر ماء ارتوازية تعمل بالطاقة الشمسية مع خزان ماء كبير وشبكة توزيع لتوفير المياه الصالحة للشرب لقرية نائية.",
+      "imageUrl": "https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?auto=format&fit=crop&q=80&w=400&h=300",
+      "progress": 100,
+      "status": "completed"
+    },
+    {
+      "id": "quran",
+      "title": "طباعة وتوزيع المصاحف",
+      "description": "شراء وتوزيع مصاحف مفسرة ومترجمة لمدارس تحفيظ القرآن الكريم والمراكز الإسلامية في الدول التي تحتاج لذلك.",
+      "imageUrl": "https://images.unsplash.com/photo-1609599006353-e629aaabfeae?auto=format&fit=crop&q=80&w=400&h=300",
+      "progress": 40,
+      "status": "ongoing"
+    },
+    {
+      "id": "orphan",
+      "title": "كفالة أيتام وطلاب علم",
+      "description": "تأمين الكفالة الشهرية الشاملة لعدد من الأيتام وطلاب العلم لتغطية تكاليف معيشتهم وتعليمهم ورعايتهم الصحية.",
+      "imageUrl": "https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&q=80&w=400&h=300",
+      "progress": 60,
+      "status": "ongoing"
+    }
+  ]
+}
